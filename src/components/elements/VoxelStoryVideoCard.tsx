@@ -171,3 +171,5 @@ export function VoxelStoryVideoCard({
     </div>
   );
 }
+
+export default VoxelStoryVideoCard;

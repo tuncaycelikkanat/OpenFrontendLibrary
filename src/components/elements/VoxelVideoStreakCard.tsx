@@ -213,3 +213,5 @@ export function VoxelVideoStreakCard({
     </section>
   );
 }
+
+export default VoxelVideoStreakCard;

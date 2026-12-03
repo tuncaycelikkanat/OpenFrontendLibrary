@@ -133,3 +133,5 @@ function LogoCard({ logo, className, children, ...props }: LogoCardProps) {
     </div>
   );
 }
+
+export default LogoCloud;

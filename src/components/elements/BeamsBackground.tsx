@@ -219,3 +219,5 @@ export function BeamsBackground({
         </div>
     );
 }
+
+export default BeamsBackground;

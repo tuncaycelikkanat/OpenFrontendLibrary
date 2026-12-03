@@ -6,7 +6,8 @@
     "categories": [
       "cards",
       "animations"
-    ]
+    ],
+    "scroll": false
   },
   {
     "id": "FlipDiskMatrix",
@@ -15,7 +16,8 @@
     "categories": [
       "animations",
       "text"
-    ]
+    ],
+    "scroll": false
   },
   {
     "id": "BorderBeamPanel",
@@ -24,14 +26,15 @@
     "categories": [
       "panels",
       "animations"
-    ]
+    ],
+    "scroll": false
   },
   {
     "id": "LipScrollZoominAnimation",
     "title": "Lip Scroll Zoomin Animation",
     "description": "A lip-scroll-zoomin-animation component.",
     "categories": [
-      "all"
+      "animations"
     ],
     "scroll": true
   },
@@ -40,7 +43,7 @@
     "title": "ScrollExpansionHero",
     "description": "ScrollExpansionHero UI component.",
     "categories": [
-      "all"
+      "animations"
     ],
     "scroll": true
   },
@@ -49,7 +52,7 @@
     "title": "ContainerScrollAnimation",
     "description": "ContainerScrollAnimation UI component.",
     "categories": [
-      "all"
+      "animations"
     ],
     "scroll": true
   },
@@ -60,7 +63,8 @@
     "categories": [
       "panels",
       "animations"
-    ]
+    ],
+    "scroll": false
   },
   {
     "id": "ParticleField",
@@ -68,7 +72,8 @@
     "description": "A canvas particle field that reacts to the mouse cursor.",
     "categories": [
       "animations"
-    ]
+    ],
+    "scroll": false
   },
   {
     "id": "GlitchText",
@@ -77,7 +82,8 @@
     "categories": [
       "text",
       "animations"
-    ]
+    ],
+    "scroll": false
   },
   {
     "id": "TiltCard",
@@ -85,7 +91,8 @@
     "description": "A glassmorphism card with 3D cursor tilt and glowing halo.",
     "categories": [
       "cards"
-    ]
+    ],
+    "scroll": false
   },
   {
     "id": "FxEffects",
@@ -457,91 +464,9 @@
     "scroll": false
   },
   {
-    "id": "LoadingButtonSpinner",
-    "title": "Loading Button Spinner",
-    "description": "A loading-button-spinner component.",
-    "categories": [
-      "buttons",
-      "loaders"
-    ],
-    "scroll": false
-  },
-  {
     "id": "ComponentsPrimitivesAvatar",
     "title": "Components Primitives Avatar",
     "description": "A components-primitives-avatar component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "ItemWithIcon",
-    "title": "Item With Icon",
-    "description": "A item-with-icon component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "SortableNestedList",
-    "title": "Sortable Nested List",
-    "description": "A sortable-nested-list component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Chart02",
-    "title": "Chart 02",
-    "description": "A chart-02 component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "VChart4",
-    "title": "V Chart 4",
-    "description": "A v-chart-4 component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Blogs3",
-    "title": "Blogs 3",
-    "description": "A blogs-3 component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "HoverCard",
-    "title": "Hover Card",
-    "description": "A hover-card component.",
-    "categories": [
-      "cards"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "LiquidGlassCarousel",
-    "title": "Liquid Glass Carousel",
-    "description": "A liquid-glass-carousel component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "UserTable",
-    "title": "User Table",
-    "description": "A user-table component.",
     "categories": [
       "animations"
     ],
@@ -557,42 +482,6 @@
     "scroll": false
   },
   {
-    "id": "GroupChat",
-    "title": "Group Chat",
-    "description": "A group-chat component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Accordion",
-    "title": "Accordion",
-    "description": "A accordion component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Charts",
-    "title": "Charts",
-    "description": "A charts component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "OfferButton",
-    "title": "Offer Button",
-    "description": "A offer-button component.",
-    "categories": [
-      "buttons"
-    ],
-    "scroll": false
-  },
-  {
     "id": "AgenticFactory3d",
     "title": "Agentic Factory 3d",
     "description": "A agentic-factory-3d component.",
@@ -602,27 +491,9 @@
     "scroll": false
   },
   {
-    "id": "VoiceChatWidget",
-    "title": "Voice Chat Widget",
-    "description": "A voice-chat-widget component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
     "id": "FoundationPrimitives",
     "title": "Foundation Primitives",
     "description": "A foundation-primitives component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "MeshGradient",
-    "title": "Mesh Gradient",
-    "description": "A mesh-gradient component.",
     "categories": [
       "animations"
     ],
@@ -659,51 +530,6 @@
     "id": "UnderlineLink",
     "title": "Underline Link",
     "description": "A underline-link component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "UserMenu",
-    "title": "User Menu",
-    "description": "A user-menu component.",
-    "categories": [
-      "navs"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "BrushChart",
-    "title": "Brush Chart",
-    "description": "A brush-chart component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "LineChart",
-    "title": "Line Chart",
-    "description": "A line-chart component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "ActivityHeatmap",
-    "title": "Activity Heatmap",
-    "description": "A activity-heatmap component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "DateRangePicker",
-    "title": "Date Range Picker",
-    "description": "A date-range-picker component.",
     "categories": [
       "animations"
     ],
@@ -755,15 +581,6 @@
     "scroll": false
   },
   {
-    "id": "Elevator",
-    "title": "Elevator",
-    "description": "A elevator component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
     "id": "StorageDistrict",
     "title": "Storage District",
     "description": "A storage-district component.",
@@ -776,33 +593,6 @@
     "id": "ColorFilterGallery",
     "title": "Color Filter Gallery",
     "description": "A color-filter-gallery component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Switch",
-    "title": "Switch",
-    "description": "A switch component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "AvatarGroup",
-    "title": "Avatar Group",
-    "description": "A avatar-group component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Meter",
-    "title": "Meter",
-    "description": "A meter component.",
     "categories": [
       "animations"
     ],
@@ -823,15 +613,6 @@
     "description": "A featured-project-hero component.",
     "categories": [
       "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Typography",
-    "title": "Typography",
-    "description": "A typography component.",
-    "categories": [
-      "text"
     ],
     "scroll": false
   },
@@ -899,51 +680,6 @@
     "scroll": false
   },
   {
-    "id": "SpacedRepetition",
-    "title": "Spaced Repetition",
-    "description": "A spaced-repetition component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "SketchButton",
-    "title": "Sketch Button",
-    "description": "A sketch-button component.",
-    "categories": [
-      "buttons"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Tabs",
-    "title": "Tabs",
-    "description": "A tabs component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Textarea",
-    "title": "Textarea",
-    "description": "A textarea component.",
-    "categories": [
-      "text"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Checkbox",
-    "title": "Checkbox",
-    "description": "A checkbox component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
     "id": "ModelPickerPrompt",
     "title": "Model Picker Prompt",
     "description": "A model-picker-prompt component.",
@@ -980,24 +716,6 @@
     "scroll": false
   },
   {
-    "id": "KokonutMarkingMenu",
-    "title": "Kokonut Marking Menu",
-    "description": "A kokonut-marking-menu component.",
-    "categories": [
-      "navs"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "ReuiTrace15",
-    "title": "Reui Trace 15",
-    "description": "A reui-trace-15 component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
     "id": "FinalCtaBanner",
     "title": "Final Cta Banner",
     "description": "A final-cta-banner component.",
@@ -1019,24 +737,6 @@
     "id": "ShaderAnimation",
     "title": "Shader Animation",
     "description": "A shader-animation component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Features8",
-    "title": "Features8",
-    "description": "Features8 UI component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Pricing",
-    "title": "Pricing",
-    "description": "Pricing UI component.",
     "categories": [
       "animations"
     ],
@@ -1097,24 +797,6 @@
     "scroll": true
   },
   {
-    "id": "ParallaxScrolling",
-    "title": "Parallax Scrolling",
-    "description": "A parallax-scrolling component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": true
-  },
-  {
-    "id": "AnimatedHero",
-    "title": "AnimatedHero",
-    "description": "AnimatedHero UI component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
     "id": "ScrollMorphHero",
     "title": "Scroll Morph Hero",
     "description": "A scroll-morph-hero component.",
@@ -1142,33 +824,6 @@
     "scroll": false
   },
   {
-    "id": "Sparkles",
-    "title": "Sparkles",
-    "description": "Sparkles UI component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "BentoGrid",
-    "title": "BentoGrid",
-    "description": "BentoGrid UI component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "PricingSection",
-    "title": "PricingSection",
-    "description": "PricingSection UI component.",
-    "categories": [
-      "panels"
-    ],
-    "scroll": false
-  },
-  {
     "id": "3dTestimonails",
     "title": "3d Testimonails",
     "description": "A 3d-testimonails component.",
@@ -1187,56 +842,11 @@
     "scroll": false
   },
   {
-    "id": "InteractiveHoverButton",
-    "title": "InteractiveHoverButton",
-    "description": "InteractiveHoverButton UI component.",
-    "categories": [
-      "buttons"
-    ],
-    "scroll": false
-  },
-  {
     "id": "SignInCard2",
     "title": "SignInCard2",
     "description": "SignInCard2 UI component.",
     "categories": [
       "cards"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "ExpandableTabs",
-    "title": "ExpandableTabs",
-    "description": "ExpandableTabs UI component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "FooterSection",
-    "title": "FooterSection",
-    "description": "FooterSection UI component.",
-    "categories": [
-      "panels"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "TextRotate",
-    "title": "TextRotate",
-    "description": "TextRotate UI component.",
-    "categories": [
-      "text"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "BackgroundPaths",
-    "title": "BackgroundPaths",
-    "description": "BackgroundPaths UI component.",
-    "categories": [
-      "animations"
     ],
     "scroll": false
   },
@@ -1250,74 +860,11 @@
     "scroll": true
   },
   {
-    "id": "InfiniteSlider",
-    "title": "InfiniteSlider",
-    "description": "InfiniteSlider UI component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "Hero",
-    "title": "Hero",
-    "description": "A hero component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
     "id": "BeamsBackground",
     "title": "BeamsBackground",
     "description": "BeamsBackground UI component.",
     "categories": [
       "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "FeatureCarousel",
-    "title": "Feature Carousel",
-    "description": "A feature-carousel component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "PricingInteraction",
-    "title": "PricingInteraction",
-    "description": "PricingInteraction UI component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "CircularTestimonials",
-    "title": "Circular Testimonials",
-    "description": "A circular-testimonials component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "V0AiChat",
-    "title": "V0AiChat",
-    "description": "V0AiChat UI component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
-    "id": "LiquidMetalButton",
-    "title": "LiquidMetalButton",
-    "description": "LiquidMetalButton UI component.",
-    "categories": [
-      "buttons"
     ],
     "scroll": false
   },

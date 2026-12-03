@@ -52,3 +52,5 @@ export const TestimonialsColumn = (props: {
 };
 
 ;
+
+export default TestimonialsColumn;

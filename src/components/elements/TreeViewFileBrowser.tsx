@@ -188,3 +188,5 @@ export function Tree({ items, selected, onSelect, expanded, defaultExpanded = []
 }
 
 export { Tree as Component };
+
+export default Tree;

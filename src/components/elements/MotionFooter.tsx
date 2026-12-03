@@ -388,3 +388,5 @@ export function CinematicFooter() {
     </>
   );
 }
+
+export default CinematicFooter;

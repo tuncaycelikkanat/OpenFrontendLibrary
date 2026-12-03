@@ -140,4 +140,6 @@ export const SignInPage: React.FC<SignInPageProps> = ({
       )}
     </div>
   );
-};  
+};
+
+export default SignInPage;

@@ -186,3 +186,5 @@ export const SidebarLink = ({
     </Link>
   );
 };
+
+export default SidebarProvider;

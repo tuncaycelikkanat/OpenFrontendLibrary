@@ -54,3 +54,5 @@ export function ZoomParallax({ images }: ZoomParallaxProps) {
 		</div>
 	);
 }
+
+export default ZoomParallax;
