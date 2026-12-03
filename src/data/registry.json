@@ -1,0 +1,1369 @@
+[
+  {
+    "id": "PricingCards",
+    "title": "Pricing Cards 3D",
+    "description": "3D interactive pricing cards with animated SVG backgrounds.",
+    "categories": [
+      "cards",
+      "animations"
+    ]
+  },
+  {
+    "id": "FlipDiskMatrix",
+    "title": "Flip Disk Matrix",
+    "description": "A mechanical flip-disk display simulation built with 3D CSS, reminiscent of old airport departure boards.",
+    "categories": [
+      "animations",
+      "text"
+    ]
+  },
+  {
+    "id": "BorderBeamPanel",
+    "title": "Border Beam Panel",
+    "description": "An elegant, animated border beam panel from Motiq.",
+    "categories": [
+      "panels",
+      "animations"
+    ]
+  },
+  {
+    "id": "LipScrollZoominAnimation",
+    "title": "Lip Scroll Zoomin Animation",
+    "description": "A lip-scroll-zoomin-animation component.",
+    "categories": [
+      "all"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "ScrollExpansionHero",
+    "title": "ScrollExpansionHero",
+    "description": "ScrollExpansionHero UI component.",
+    "categories": [
+      "all"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "ContainerScrollAnimation",
+    "title": "ContainerScrollAnimation",
+    "description": "ContainerScrollAnimation UI component.",
+    "categories": [
+      "all"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "AuroraBackground",
+    "title": "Aurora Background",
+    "description": "Animated background with aurora, grid, noise and vignette layers.",
+    "categories": [
+      "panels",
+      "animations"
+    ]
+  },
+  {
+    "id": "ParticleField",
+    "title": "Particle Field",
+    "description": "A canvas particle field that reacts to the mouse cursor.",
+    "categories": [
+      "animations"
+    ]
+  },
+  {
+    "id": "GlitchText",
+    "title": "Glitch Gradient Text",
+    "description": "Glitch + animated gradient colorful text effect.",
+    "categories": [
+      "text",
+      "animations"
+    ]
+  },
+  {
+    "id": "TiltCard",
+    "title": "3D Tilt Glass Card",
+    "description": "A glassmorphism card with 3D cursor tilt and glowing halo.",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "FxEffects",
+    "title": "Scroll Progress + Cursor Glow",
+    "description": "Scroll progress bar with a cursor-following glow effect.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "Splite",
+    "title": "Splite",
+    "description": "Splite UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SpotlightCard",
+    "title": "Spotlight Card",
+    "description": "A spotlight-card component.",
+    "categories": [
+      "cards"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "AdaptiveNotchNavigationBar",
+    "title": "Adaptive Notch Navigation Bar",
+    "description": "A adaptive-notch-navigation-bar component.",
+    "categories": [
+      "navs"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "QuantumCloudLoader",
+    "title": "Quantum Cloud Loader",
+    "description": "A quantum-cloud-loader component.",
+    "categories": [
+      "loaders"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "WaveField",
+    "title": "Wave Field",
+    "description": "A wave-field component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "HelixChronoMatrix",
+    "title": "Helix Chrono Matrix",
+    "description": "A helix-chrono-matrix component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "HyperdimensionalVoxelCube",
+    "title": "Hyperdimensional Voxel Cube",
+    "description": "A hyperdimensional-voxel-cube component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Voxcoach",
+    "title": "Voxcoach",
+    "description": "Voxcoach UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "PrismHero",
+    "title": "Prism Hero",
+    "description": "A prism-hero component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "EllipseCarousel",
+    "title": "Ellipse Carousel",
+    "description": "A ellipse-carousel component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "FractalGlass",
+    "title": "Fractal Glass",
+    "description": "A fractal-glass component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "DancingLetters",
+    "title": "Dancing Letters",
+    "description": "A dancing-letters component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "PixelArcLoader",
+    "title": "Pixel Arc Loader",
+    "description": "A pixel-arc-loader component.",
+    "categories": [
+      "loaders"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SakuraEditorialPoster",
+    "title": "Sakura Editorial Poster",
+    "description": "A sakura-editorial-poster component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "WavesShader",
+    "title": "WavesShader",
+    "description": "WavesShader UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Test",
+    "title": "Test",
+    "description": "Test UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "MasonryLightbox",
+    "title": "Masonry Lightbox",
+    "description": "A masonry-lightbox component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SonarGrid",
+    "title": "Sonar Grid",
+    "description": "A sonar-grid component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ButtonsRipple",
+    "title": "Buttons Ripple",
+    "description": "A buttons-ripple component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "MusicVideoPinStack",
+    "title": "Music Video Pin Stack",
+    "description": "A music-video-pin-stack component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "FolderCard",
+    "title": "Folder Card",
+    "description": "A folder-card component.",
+    "categories": [
+      "cards"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "KanbanBoard",
+    "title": "Kanban Board",
+    "description": "A kanban-board component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "TierListMaker",
+    "title": "Tier List Maker",
+    "description": "A tier-list-maker component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ShareFileDialog",
+    "title": "Share File Dialog",
+    "description": "A share-file-dialog component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "AgentTrace",
+    "title": "Agent Trace",
+    "description": "A agent-trace component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SignaturePad",
+    "title": "Signature Pad",
+    "description": "A signature-pad component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "VariableTextProximity",
+    "title": "Variable Text Proximity",
+    "description": "A variable-text-proximity component.",
+    "categories": [
+      "text"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "InteractiveBlurReveal",
+    "title": "Interactive Blur Reveal",
+    "description": "A interactive-blur-reveal component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "RadialBurst",
+    "title": "Radial Burst",
+    "description": "A radial-burst component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "SplitAxisConvergence",
+    "title": "Split Axis Convergence",
+    "description": "A split-axis-convergence component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "DotTransition",
+    "title": "Dot Transition",
+    "description": "A dot-transition component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "BuildersCommunityHero",
+    "title": "Builders Community Hero",
+    "description": "A builders-community-hero component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ShinyButton",
+    "title": "Shiny Button",
+    "description": "A shiny-button component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "DraggableWidgetGrid",
+    "title": "Draggable Widget Grid",
+    "description": "A draggable-widget-grid component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "GetStartedButton",
+    "title": "Get Started Button",
+    "description": "A get-started-button component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ModelPicker",
+    "title": "Model Picker",
+    "description": "A model-picker component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "MorphingScrollNavbar",
+    "title": "Morphing Scroll Navbar",
+    "description": "A morphing-scroll-navbar component.",
+    "categories": [
+      "navs"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "RevealText",
+    "title": "Reveal Text",
+    "description": "A reveal-text component.",
+    "categories": [
+      "text"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "MetaballsShader",
+    "title": "MetaballsShader",
+    "description": "MetaballsShader UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "PrimitiveInputMask",
+    "title": "Primitive Input Mask",
+    "description": "A primitive-input-mask component.",
+    "categories": [
+      "forms"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "LoadingButtonSpinner",
+    "title": "Loading Button Spinner",
+    "description": "A loading-button-spinner component.",
+    "categories": [
+      "buttons",
+      "loaders"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ComponentsPrimitivesAvatar",
+    "title": "Components Primitives Avatar",
+    "description": "A components-primitives-avatar component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ItemWithIcon",
+    "title": "Item With Icon",
+    "description": "A item-with-icon component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SortableNestedList",
+    "title": "Sortable Nested List",
+    "description": "A sortable-nested-list component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Chart02",
+    "title": "Chart 02",
+    "description": "A chart-02 component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "VChart4",
+    "title": "V Chart 4",
+    "description": "A v-chart-4 component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Blogs3",
+    "title": "Blogs 3",
+    "description": "A blogs-3 component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "HoverCard",
+    "title": "Hover Card",
+    "description": "A hover-card component.",
+    "categories": [
+      "cards"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "LiquidGlassCarousel",
+    "title": "Liquid Glass Carousel",
+    "description": "A liquid-glass-carousel component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "UserTable",
+    "title": "User Table",
+    "description": "A user-table component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "LightShader",
+    "title": "LightShader",
+    "description": "LightShader UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "GroupChat",
+    "title": "Group Chat",
+    "description": "A group-chat component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Accordion",
+    "title": "Accordion",
+    "description": "A accordion component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Charts",
+    "title": "Charts",
+    "description": "A charts component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "OfferButton",
+    "title": "Offer Button",
+    "description": "A offer-button component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "AgenticFactory3d",
+    "title": "Agentic Factory 3d",
+    "description": "A agentic-factory-3d component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "VoiceChatWidget",
+    "title": "Voice Chat Widget",
+    "description": "A voice-chat-widget component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "FoundationPrimitives",
+    "title": "Foundation Primitives",
+    "description": "A foundation-primitives component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "MeshGradient",
+    "title": "Mesh Gradient",
+    "description": "A mesh-gradient component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ImageTrail",
+    "title": "Image Trail",
+    "description": "A image-trail component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "TreeViewFileBrowser",
+    "title": "Tree View File Browser",
+    "description": "A tree-view-file-browser component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SegmentedControl",
+    "title": "Segmented Control",
+    "description": "A segmented-control component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "UnderlineLink",
+    "title": "Underline Link",
+    "description": "A underline-link component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "UserMenu",
+    "title": "User Menu",
+    "description": "A user-menu component.",
+    "categories": [
+      "navs"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "BrushChart",
+    "title": "Brush Chart",
+    "description": "A brush-chart component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "LineChart",
+    "title": "Line Chart",
+    "description": "A line-chart component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ActivityHeatmap",
+    "title": "Activity Heatmap",
+    "description": "A activity-heatmap component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "DateRangePicker",
+    "title": "Date Range Picker",
+    "description": "A date-range-picker component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "CircularThemeReveal",
+    "title": "Circular Theme Reveal",
+    "description": "A circular-theme-reveal component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SpaceLogin",
+    "title": "Space Login",
+    "description": "A space-login component.",
+    "categories": [
+      "forms"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "VoxelStoryVideoCard",
+    "title": "Voxel Story Video Card",
+    "description": "A voxel-story-video-card component.",
+    "categories": [
+      "cards"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "VoxelVideoStreakCard",
+    "title": "Voxel Video Streak Card",
+    "description": "A voxel-video-streak-card component.",
+    "categories": [
+      "cards"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "PolaroidLineCarousel",
+    "title": "Polaroid Line Carousel",
+    "description": "A polaroid-line-carousel component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Elevator",
+    "title": "Elevator",
+    "description": "A elevator component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "StorageDistrict",
+    "title": "Storage District",
+    "description": "A storage-district component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ColorFilterGallery",
+    "title": "Color Filter Gallery",
+    "description": "A color-filter-gallery component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Switch",
+    "title": "Switch",
+    "description": "A switch component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "AvatarGroup",
+    "title": "Avatar Group",
+    "description": "A avatar-group component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Meter",
+    "title": "Meter",
+    "description": "A meter component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "DataRain",
+    "title": "Data Rain",
+    "description": "A data-rain component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "FeaturedProjectHero",
+    "title": "Featured Project Hero",
+    "description": "A featured-project-hero component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Typography",
+    "title": "Typography",
+    "description": "A typography component.",
+    "categories": [
+      "text"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SourceLens",
+    "title": "Source Lens",
+    "description": "A source-lens component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "GlassFold",
+    "title": "Glass Fold",
+    "description": "A glass-fold component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "TabsRovingFocus",
+    "title": "Tabs Roving Focus",
+    "description": "A tabs-roving-focus component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "LiquidSculptureHero",
+    "title": "Liquid Sculpture Hero",
+    "description": "A liquid-sculpture-hero component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "UnlumenMotionFaqsAccordion",
+    "title": "UnlumenMotionFaqsAccordion",
+    "description": "UnlumenMotionFaqsAccordion UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "WordmarkNewsletterSignup",
+    "title": "Wordmark Newsletter Signup",
+    "description": "A wordmark-newsletter-signup component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "DuotoneTeamRoster",
+    "title": "Duotone Team Roster",
+    "description": "A duotone-team-roster component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SpacedRepetition",
+    "title": "Spaced Repetition",
+    "description": "A spaced-repetition component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SketchButton",
+    "title": "Sketch Button",
+    "description": "A sketch-button component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Tabs",
+    "title": "Tabs",
+    "description": "A tabs component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Textarea",
+    "title": "Textarea",
+    "description": "A textarea component.",
+    "categories": [
+      "text"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Checkbox",
+    "title": "Checkbox",
+    "description": "A checkbox component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ModelPickerPrompt",
+    "title": "Model Picker Prompt",
+    "description": "A model-picker-prompt component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ToolCallIndicator",
+    "title": "Tool Call Indicator",
+    "description": "A tool-call-indicator component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "CurtainSplitHero",
+    "title": "Curtain Split Hero",
+    "description": "A curtain-split-hero component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "PerspectiveTunnelHero",
+    "title": "Perspective Tunnel Hero",
+    "description": "A perspective-tunnel-hero component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "KokonutMarkingMenu",
+    "title": "Kokonut Marking Menu",
+    "description": "A kokonut-marking-menu component.",
+    "categories": [
+      "navs"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ReuiTrace15",
+    "title": "Reui Trace 15",
+    "description": "A reui-trace-15 component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "FinalCtaBanner",
+    "title": "Final Cta Banner",
+    "description": "A final-cta-banner component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "AnalyticsBento",
+    "title": "Analytics Bento",
+    "description": "A analytics-bento component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ShaderAnimation",
+    "title": "Shader Animation",
+    "description": "A shader-animation component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Features8",
+    "title": "Features8",
+    "description": "Features8 UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Pricing",
+    "title": "Pricing",
+    "description": "Pricing UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "TestimonialsColumns1",
+    "title": "TestimonialsColumns1",
+    "description": "TestimonialsColumns1 UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "InteractiveImageAccordion",
+    "title": "Interactive Image Accordion",
+    "description": "A interactive-image-accordion component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "LiquidGlassButton",
+    "title": "Liquid Glass Button",
+    "description": "A liquid-glass-button component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SignIn",
+    "title": "Sign In",
+    "description": "A sign-in component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Sidebar",
+    "title": "Sidebar",
+    "description": "Sidebar UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "MotionFooter",
+    "title": "Motion Footer",
+    "description": "A motion-footer component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "ParallaxScrolling",
+    "title": "Parallax Scrolling",
+    "description": "A parallax-scrolling component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "AnimatedHero",
+    "title": "AnimatedHero",
+    "description": "AnimatedHero UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ScrollMorphHero",
+    "title": "Scroll Morph Hero",
+    "description": "A scroll-morph-hero component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "LogoCloud2",
+    "title": "Logo Cloud 2",
+    "description": "A logo-cloud-2 component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "AnimatedShaderHero",
+    "title": "Animated Shader Hero",
+    "description": "A animated-shader-hero component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Sparkles",
+    "title": "Sparkles",
+    "description": "Sparkles UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "BentoGrid",
+    "title": "BentoGrid",
+    "description": "BentoGrid UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "PricingSection",
+    "title": "PricingSection",
+    "description": "PricingSection UI component.",
+    "categories": [
+      "panels"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "3dTestimonails",
+    "title": "3d Testimonails",
+    "description": "A 3d-testimonails component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "AiPromptBox",
+    "title": "Ai Prompt Box",
+    "description": "A ai-prompt-box component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "InteractiveHoverButton",
+    "title": "InteractiveHoverButton",
+    "description": "InteractiveHoverButton UI component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "SignInCard2",
+    "title": "SignInCard2",
+    "description": "SignInCard2 UI component.",
+    "categories": [
+      "cards"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ExpandableTabs",
+    "title": "ExpandableTabs",
+    "description": "ExpandableTabs UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "FooterSection",
+    "title": "FooterSection",
+    "description": "FooterSection UI component.",
+    "categories": [
+      "panels"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "TextRotate",
+    "title": "TextRotate",
+    "description": "TextRotate UI component.",
+    "categories": [
+      "text"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "BackgroundPaths",
+    "title": "BackgroundPaths",
+    "description": "BackgroundPaths UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ZoomParallax",
+    "title": "Zoom Parallax",
+    "description": "A zoom-parallax component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "InfiniteSlider",
+    "title": "InfiniteSlider",
+    "description": "InfiniteSlider UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "Hero",
+    "title": "Hero",
+    "description": "A hero component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "BeamsBackground",
+    "title": "BeamsBackground",
+    "description": "BeamsBackground UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "FeatureCarousel",
+    "title": "Feature Carousel",
+    "description": "A feature-carousel component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "PricingInteraction",
+    "title": "PricingInteraction",
+    "description": "PricingInteraction UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "CircularTestimonials",
+    "title": "Circular Testimonials",
+    "description": "A circular-testimonials component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "V0AiChat",
+    "title": "V0AiChat",
+    "description": "V0AiChat UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "LiquidMetalButton",
+    "title": "LiquidMetalButton",
+    "description": "LiquidMetalButton UI component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "DisplayCards",
+    "title": "DisplayCards",
+    "description": "DisplayCards UI component.",
+    "categories": [
+      "cards"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "HalftoneWordmarkFooter",
+    "title": "Halftone Wordmark Footer",
+    "description": "A halftone-wordmark-footer component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "VapourTextEffect",
+    "title": "Vapour Text Effect",
+    "description": "A vapour-text-effect component.",
+    "categories": [
+      "text"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "ModernStunningSignIn",
+    "title": "Modern Stunning Sign In",
+    "description": "A modern-stunning-sign-in component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "AnimateCardAnimation",
+    "title": "Animate Card Animation",
+    "description": "A animate-card-animation component.",
+    "categories": [
+      "cards"
+    ],
+    "scroll": false
+  }
+]
