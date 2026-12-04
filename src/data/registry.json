@@ -912,5 +912,14 @@
       "cards"
     ],
     "scroll": false
+  },
+  {
+    "id": "UiableSwitchAnimatedTheme",
+    "title": "UiableSwitchAnimatedTheme",
+    "description": "UiableSwitchAnimatedTheme UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
