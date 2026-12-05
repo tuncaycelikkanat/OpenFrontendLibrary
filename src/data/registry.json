@@ -921,5 +921,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "CrestLiquidTabBar",
+    "title": "Crest Liquid Tab Bar",
+    "description": "Crest Liquid Tab Bar UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
