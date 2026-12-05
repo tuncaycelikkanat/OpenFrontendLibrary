@@ -930,5 +930,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "DepotOrderButton",
+    "title": "Depot Order Button",
+    "description": "Depot Order Button UI component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
   }
 ]
