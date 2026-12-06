@@ -948,5 +948,14 @@
       "buttons"
     ],
     "scroll": false
+  },
+  {
+    "id": "QuartoOtpInput",
+    "title": "Quarto Otp Input",
+    "description": "Quarto Otp Input UI component.",
+    "categories": [
+      "forms"
+    ],
+    "scroll": false
   }
 ]
