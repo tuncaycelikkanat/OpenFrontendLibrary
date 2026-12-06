@@ -939,5 +939,14 @@
       "buttons"
     ],
     "scroll": false
+  },
+  {
+    "id": "DartSendButton",
+    "title": "Dart Send Button",
+    "description": "Dart Send Button UI component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
   }
 ]
