@@ -1,6 +1,6 @@
 /**
  * Crest — Liquid Bottom Navigation Tab Bar, a free piece by Code and Chill.
- * Full component: 3 skins with a skin picker and real hash-linked sections: https://codeandchill.store/components/crest?utm_source=21st&utm_medium=code
+ * Full component: 3 skins with a skin picker and real hash-linked sections: https://codeandchill.store/components/crest
  */
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
 import { Bell, Folder, House, MessageCircle, User, type LucideIcon } from "lucide-react";

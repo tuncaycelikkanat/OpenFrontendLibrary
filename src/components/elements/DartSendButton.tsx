@@ -1,6 +1,6 @@
 /**
  * Dart — Paper Plane Send Button, a free piece by Code and Chill.
- * Full version: zero-dependency HTML/CSS/JS drop-in, press feedback and the frame-scrub rig: https://codeandchill.store/components/dart?utm_source=21st&utm_medium=code
+ * Full version: zero-dependency HTML/CSS/JS drop-in, press feedback and the frame-scrub rig: https://codeandchill.store/components/dart
  */
 import { useCallback, useEffect, useRef, useState } from "react";
 

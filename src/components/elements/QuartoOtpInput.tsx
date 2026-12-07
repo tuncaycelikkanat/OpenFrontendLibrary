@@ -1,7 +1,7 @@
 "use client";
 /**
  * Quarto — Animated OTP Input (4-digit Verification Code), a free piece by Code and Chill.
- * Full version: SMS autofill, resend timer and sound: https://codeandchill.store/components/quarto?utm_source=21st&utm_medium=code
+ * Full version: SMS autofill, resend timer and sound: https://codeandchill.store/components/quarto
  */
 
 import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";

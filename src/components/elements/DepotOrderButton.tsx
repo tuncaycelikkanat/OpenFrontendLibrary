@@ -1,6 +1,6 @@
 /**
  * Depot — Animated Order Button with a Delivery Van, a free piece by Code and Chill.
- * Full version: the checkout card, delivery note and one-line re-skin: https://codeandchill.store/components/depot?utm_source=21st&utm_medium=code
+ * Full version: the checkout card, delivery note and one-line re-skin: https://codeandchill.store/components/depot
  */
 import { useCallback, useEffect, useId, useRef, useState, type RefObject } from "react";
 
