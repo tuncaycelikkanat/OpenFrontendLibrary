@@ -957,5 +957,14 @@
       "forms"
     ],
     "scroll": false
+  },
+  {
+    "id": "ThinkingState",
+    "title": "Thinking State",
+    "description": "Thinking State UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
