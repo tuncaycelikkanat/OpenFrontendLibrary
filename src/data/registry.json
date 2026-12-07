@@ -957,5 +957,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "DiceThrow",
+    "title": "Dice Throw",
+    "description": "Dice Throw UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
