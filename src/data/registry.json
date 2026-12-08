@@ -966,5 +966,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "BarbellLoader",
+    "title": "Barbell Loader",
+    "description": "Barbell Loader UI component.",
+    "categories": [
+      "loaders"
+    ],
+    "scroll": false
   }
 ]
