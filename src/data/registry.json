@@ -975,5 +975,14 @@
       "loaders"
     ],
     "scroll": false
+  },
+  {
+    "id": "FeatureConstellationShowcase",
+    "title": "Feature Constellation Showcase",
+    "description": "Feature Constellation Showcase UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
