@@ -984,5 +984,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "AmicroSmoothDotShift",
+    "title": "AmicroSmoothDotShift",
+    "description": "AmicroSmoothDotShift UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
