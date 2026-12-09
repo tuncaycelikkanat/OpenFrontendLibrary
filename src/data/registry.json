@@ -993,5 +993,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "VessaStockChart",
+    "title": "Vessa Stock Chart",
+    "description": "Vessa Stock Chart UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
