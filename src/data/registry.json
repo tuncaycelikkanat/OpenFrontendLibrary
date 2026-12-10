@@ -1002,5 +1002,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "ClosingTilesSphere",
+    "title": "Closing Tiles Sphere",
+    "description": "Closing Tiles Sphere UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
