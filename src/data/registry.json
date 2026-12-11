@@ -1011,5 +1011,23 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "XevrionWalletCards",
+    "title": "XevrionWalletCards",
+    "description": "XevrionWalletCards UI component.",
+    "categories": [
+      "cards"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "XevrionClockField",
+    "title": "XevrionClockField",
+    "description": "XevrionClockField UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
