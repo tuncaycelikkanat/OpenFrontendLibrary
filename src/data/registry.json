@@ -1029,5 +1029,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "BloomGestureGarden",
+    "title": "Bloom Gesture Garden",
+    "description": "Bloom Gesture Garden UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
