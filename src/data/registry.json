@@ -1038,5 +1038,23 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "FancyGiftReveal",
+    "title": "FancyGiftReveal",
+    "description": "FancyGiftReveal UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "FancyFrostGlass",
+    "title": "FancyFrostGlass",
+    "description": "FancyFrostGlass UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
