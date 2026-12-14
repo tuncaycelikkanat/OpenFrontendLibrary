@@ -1056,5 +1056,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "CossPCombobox18",
+    "title": "CossPCombobox18",
+    "description": "CossPCombobox18 UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
