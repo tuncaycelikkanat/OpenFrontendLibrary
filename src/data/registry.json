@@ -1065,5 +1065,23 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "GlobeStudy",
+    "title": "Globe Study",
+    "description": "Globe Study UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
+  },
+  {
+    "id": "InfiniteGrid",
+    "title": "Infinite Grid",
+    "description": "Infinite Grid UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
