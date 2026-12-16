@@ -1083,5 +1083,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "FrozenSession",
+    "title": "Frozen Session",
+    "description": "Frozen Session UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
