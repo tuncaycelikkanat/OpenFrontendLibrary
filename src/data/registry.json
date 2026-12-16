@@ -1092,5 +1092,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "ContributionWorlds",
+    "title": "Contribution Worlds",
+    "description": "Contribution Worlds UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
