@@ -1101,5 +1101,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "LiquidGlassCursor",
+    "title": "Liquid Glass Cursor",
+    "description": "Liquid Glass Cursor UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
