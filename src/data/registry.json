@@ -1101,5 +1101,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "BeuiPollVote",
+    "title": "BeuiPollVote",
+    "description": "BeuiPollVote UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
