@@ -153,7 +153,7 @@ function SourceMark({ iconUrl }: { iconUrl?: string }) {
   );
 }
 
-export default function ThinkingState({
+export function ThinkingState({
   variant = "steps",
   rows,
   activeLabel,
@@ -347,6 +347,21 @@ export default function ThinkingState({
           </div>
         </div>
       </div>
+    </div>
+  );
+}
+
+
+const DEMO_ROWS: ThinkingRow[] = [
+  { primary: "Scanning repository structure", secondary: "12 files", mono: true },
+  { primary: "Verifying component exports", secondary: "122 modules", mono: true },
+  { primary: "Running production build", secondary: "1.47s", mono: true },
+];
+
+export default function ThinkingStatePreview(props: Partial<ThinkingStateProps>) {
+  return (
+    <div className="w-full max-w-md">
+      <ThinkingState variant="steps" rows={props.rows ?? DEMO_ROWS} {...props} />
     </div>
   );
 }

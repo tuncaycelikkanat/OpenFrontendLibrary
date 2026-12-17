@@ -698,4 +698,12 @@ export function ContributionWorlds({ days, src, label, variant = "beach", classN
   );
 }
 
-export default ContributionWorlds;
+const DEMO_DAYS: ContributionDay[] = Array.from({ length: 84 }, (_, i) => {
+  const d = new Date(Date.UTC(2026, 8, 1 + i));
+  const count = (i * 7 + 3) % 9;
+  return { date: d.toISOString().slice(0, 10), count };
+});
+
+export default function ContributionWorldsPreview(props: Partial<ContributionWorldsProps>) {
+  return <ContributionWorlds {...props} days={props.days ?? DEMO_DAYS} />;
+}

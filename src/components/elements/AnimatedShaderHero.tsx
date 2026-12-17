@@ -529,4 +529,14 @@ void main(void) {
 	O=vec4(col,1);
 }`;
 
-export default Hero;
+export default function AnimatedShaderHeroPreview(props: Partial<HeroProps>) {
+  return (
+    <Hero
+      trustBadge={props.trustBadge ?? { text: "Next-Gen Interface", icons: ["✨"] }}
+      headline={props.headline ?? { line1: "Crafted Motion", line2: "Built for Speed" }}
+      subtitle={props.subtitle ?? "Interactive shader backgrounds and fluid typography ready for production."}
+      buttons={props.buttons ?? { primary: { text: "Get Started" }, secondary: { text: "Learn More" } }}
+      {...props}
+    />
+  );
+}

@@ -204,7 +204,7 @@ const reveal = {
   show: { opacity: 1, y: 0, filter: 'blur(0px)' },
 };
 
-export default function CommunityOrbit({
+export function CommunityOrbit({
   items,
   stats,
   headline,
@@ -362,3 +362,23 @@ export default function CommunityOrbit({
 }
 
 export { CommunityOrbit as Component };
+
+const DEMO_ORBIT_ITEMS: OrbitItem[] = [
+  { kind: "avatar", ring: "outer", angle: 25, src: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&fit=crop", color: "#6366f1" },
+  { kind: "pill", ring: "outer", angle: 110, icon: "⚡", label: "Shipped v2.0" },
+  { kind: "card", ring: "outer", angle: 205, emoji: "🚀", badge: "12" },
+  { kind: "status", ring: "inner", angle: 65, label: "Live" },
+  { kind: "check", ring: "inner", angle: 250 },
+];
+
+export default function BuildersCommunityHeroPreview(props: Partial<CommunityOrbitProps>) {
+  return (
+    <CommunityOrbit
+      items={props.items ?? DEMO_ORBIT_ITEMS}
+      stats={props.stats ?? [{ value: "12k+", label: "Builders" }, { value: "450+", label: "Components" }]}
+      headline={props.headline ?? <>Build faster<br />together.</>}
+      tags={props.tags ?? [{ label: "React" }, { label: "Tailwind" }, { label: "Motion" }]}
+      {...props}
+    />
+  );
+}

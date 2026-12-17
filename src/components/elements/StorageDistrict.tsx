@@ -92,7 +92,23 @@ export function StorageDistrict({ root, capacityBytes = 64_000_000_000, title = 
   </section>;
 }
 
-export default StorageDistrict;
+const DEMO_STORAGE: StorageNode = {
+  id: "root",
+  name: "Workspace",
+  kind: "folder",
+  children: [
+    { id: "media", name: "Media", kind: "folder", bytes: 420_000_000, modifiedAt: "2026-11-12", children: [
+      { id: "vid", name: "hero.mp4", kind: "file", bytes: 280_000_000, modifiedAt: "2026-11-10" },
+      { id: "img", name: "cover.webp", kind: "file", bytes: 140_000_000, modifiedAt: "2026-11-12" },
+    ]},
+    { id: "src", name: "Source", kind: "folder", bytes: 85_000_000, modifiedAt: "2026-11-15" },
+    { id: "dist", name: "Build", kind: "folder", bytes: 190_000_000, modifiedAt: "2026-11-16" },
+  ],
+};
+
+export default function StorageDistrictPreview(props: Partial<StorageDistrictProps>) {
+  return <StorageDistrict {...props} root={props.root ?? DEMO_STORAGE} capacityBytes={props.capacityBytes ?? 1_000_000_000} />;
+}
 
 const styles = `
 .storage-district{--sd-surface:light-dark(#fff,#111);--sd-ink:light-dark(#171717,#ededed);--sd-muted:light-dark(#686868,#aaa);--sd-border:light-dark(#e8e8e8,#2a2a2a);--sd-hover:light-dark(#f4f4f4,#242424);--sd-subtle:light-dark(#fafafa,#181818);--sd-selected:light-dark(#171717,#ededed);--sd-on-selected:light-dark(#fff,#151515);--sd-ground:light-dark(#f1f4f7,#191e24);--sd-blue-0:light-dark(#dfe5ec,#263444);--sd-blue-1:light-dark(#d1e1f3,#314e70);--sd-blue-2:light-dark(#a6c7e9,#496f9b);--sd-blue-3:light-dark(#7eaddc,#6b9dcd);--sd-blue-4:light-dark(#568bc2,#91bae0);--sd-icon:light-dark(#304d6c,#b4d2ed);--sd-danger:light-dark(#bc3030,#ef8a8a);--sd-shadow:light-dark(#00000008,#00000030);color:var(--sd-ink);background:var(--sd-surface);border:1px solid var(--sd-border);border-radius:14px;box-shadow:0 3px 16px var(--sd-shadow);width:100%;max-width:720px;margin-inline:auto;overflow:hidden;font-family:Inter,Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:13px;line-height:1.5;text-align:left;box-sizing:border-box;isolation:isolate}

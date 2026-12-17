@@ -177,4 +177,16 @@ export function MotionAccordion({
   );
 }
 
-export default MotionAccordion;
+const DEMO_FAQS: MotionAccordionItem[] = [
+  { question: "How do I use these components?", answer: "Copy any component directly into your React + Tailwind project." },
+  { question: "Do they support dark mode?", answer: "Yes, every component adapts cleanly to light and dark themes." },
+  { question: "Are animations hardware accelerated?", answer: "Yes, built on Motion and CSS transforms for 60fps performance." },
+];
+
+export default function UnlumenMotionFaqsAccordionPreview(props: Partial<MotionAccordionProps>) {
+  return (
+    <div className="w-full max-w-xl">
+      <MotionAccordion {...props} items={props.items ?? DEMO_FAQS} />
+    </div>
+  );
+}

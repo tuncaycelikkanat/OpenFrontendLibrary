@@ -123,4 +123,17 @@ export function SegmentedControl<T extends string>({
   );
 }
 
-export default SegmentedControl;
+export default function SegmentedControlPreview() {
+  const [val, setVal] = React.useState("daily");
+  return (
+    <SegmentedControl
+      value={val}
+      onValueChange={setVal}
+      options={[
+        { value: "daily", label: "Daily" },
+        { value: "weekly", label: "Weekly", badge: "New" },
+        { value: "monthly", label: "Monthly" },
+      ]}
+    />
+  );
+}

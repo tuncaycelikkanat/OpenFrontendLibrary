@@ -771,4 +771,13 @@ export function AgentTrace({
   )
 }
 
-export default AgentTrace
+const DEMO_SPANS: TraceSpan[] = [
+  { id: "s1", label: "orchestrator", start: 0, end: 1800, kind: "agent", status: "ok", detail: "3 steps" },
+  { id: "s2", label: "plan_task", start: 80, end: 520, kind: "model", parentId: "s1", tokens: 420 },
+  { id: "s3", label: "search_docs", start: 540, end: 1120, kind: "tool", parentId: "s1", detail: "12 matches" },
+  { id: "s4", label: "write_answer", start: 1150, end: 1780, kind: "model", parentId: "s1", tokens: 890 },
+];
+
+export default function AgentTracePreview(props: Partial<AgentTraceProps>) {
+  return <AgentTrace {...props} spans={props.spans ?? DEMO_SPANS} />;
+}

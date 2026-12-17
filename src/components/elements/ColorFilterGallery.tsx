@@ -403,4 +403,13 @@ export function ColorFilterGallery({
   );
 }
 
-export default ColorFilterGallery;
+const DEMO_GALLERY: ColorFilterItem[] = [
+  { src: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500&auto=format&fit=crop", title: "Crimson Horizon", color: "red" },
+  { src: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500&auto=format&fit=crop", title: "Oceanic Blue", color: "blue" },
+  { src: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500&auto=format&fit=crop", title: "Emerald Canopy", color: "green" },
+  { src: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500&auto=format&fit=crop", title: "Golden Valley", color: "yellow" },
+];
+
+export default function ColorFilterGalleryPreview(props: Partial<ColorFilterGalleryProps>) {
+  return <ColorFilterGallery {...props} items={props.items ?? DEMO_GALLERY} />;
+}

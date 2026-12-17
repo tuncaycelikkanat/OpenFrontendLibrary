@@ -161,7 +161,7 @@ function Segmented({ label, options, value, onChange }: { label: string; options
   );
 }
 
-export default function VessaStockChart({
+export function VessaStockChart({
   title = "Inventory statistics",
   subtitle = "Stock movements at cost",
   ranges,
@@ -436,4 +436,35 @@ export default function VessaStockChart({
       </motion.section>
     </div>
   );
+}
+
+
+const DEMO_RANGES: StockRange[] = [
+  {
+    id: "monthly",
+    label: "Monthly",
+    unit: "month",
+    periods: [
+      { label: "Jul", stockIn: 42000, stockOut: 31000, value: 64000 },
+      { label: "Aug", stockIn: 48000, stockOut: 39000, value: 73000 },
+      { label: "Sep", stockIn: 51000, stockOut: 44000, value: 80000 },
+      { label: "Oct", stockIn: 59000, stockOut: 47000, value: 92000 },
+      { label: "Nov", stockIn: 63000, stockOut: 52000, value: 103000 },
+    ],
+  },
+  {
+    id: "weekly",
+    label: "Weekly",
+    unit: "week",
+    periods: [
+      { label: "W1", stockIn: 12000, stockOut: 9500, value: 88000 },
+      { label: "W2", stockIn: 15000, stockOut: 11200, value: 91800 },
+      { label: "W3", stockIn: 14200, stockOut: 12800, value: 93200 },
+      { label: "W4", stockIn: 17800, stockOut: 13400, value: 97600 },
+    ],
+  },
+];
+
+export default function VessaStockChartPreview(props: Partial<VessaStockChartProps>) {
+  return <VessaStockChart ranges={props.ranges ?? DEMO_RANGES} title={props.title ?? "Inventory Overview"} {...props} />;
 }

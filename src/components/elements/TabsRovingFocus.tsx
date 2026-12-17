@@ -18,7 +18,7 @@ export type Tab = {
  * clickable is not reachable for anyone navigating by keyboard, and the roving
  * tabindex below is what the ARIA pattern actually requires.
  */
-export default function Tabs({
+export function Tabs({
   tabs,
   value,
   defaultValue,
@@ -106,6 +106,21 @@ export default function Tabs({
           {children(active)}
         </div>
       )}
+    </div>
+  );
+}
+
+export default function TabsRovingFocusPreview() {
+  const demoTabs: Tab[] = [
+    { id: "overview", label: "Overview" },
+    { id: "tokens", label: "Tokens", badge: "12" },
+    { id: "code", label: "Code" },
+  ];
+  return (
+    <div className="w-full max-w-md rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+      <Tabs tabs={demoTabs} defaultValue="overview">
+        {(active) => <p className="text-sm opacity-80">Active tab panel: <strong>{active}</strong></p>}
+      </Tabs>
     </div>
   );
 }

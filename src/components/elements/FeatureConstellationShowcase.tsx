@@ -2123,4 +2123,4 @@ FeatureConstellationShowcase.displayName = "FeatureConstellationShowcase";
 
 export { FeatureConstellationShowcase, featureShowcaseVariants };
 
-export default DEFAULT_SHOWCASE_ITEMS;
+export default FeatureConstellationShowcase;

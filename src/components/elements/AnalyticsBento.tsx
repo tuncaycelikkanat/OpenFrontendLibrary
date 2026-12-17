@@ -763,4 +763,54 @@ export function AnalyticsBento({
   );
 }
 
-export default AnalyticsBento;
+const DEMO_ANALYTICS: AnalyticsBentoProps = {
+  currency: "$",
+  revenue: {
+    label: "Monthly Revenue",
+    value: 84250,
+    delta: "+18.4%",
+    series: [
+      { label: "Jan", value: 42 }, { label: "Feb", value: 48 }, { label: "Mar", value: 55 },
+      { label: "Apr", value: 52 }, { label: "May", value: 68 }, { label: "Jun", value: 84 },
+    ],
+  },
+  sessions: {
+    label: "Active Sessions",
+    value: 24890,
+    delta: "+12.1%",
+    desktop: [[12, 18, 25, 32, 28, 36, 42, 38], [10, 14, 20, 24, 22, 28, 31, 29]],
+    mobile: [[8, 12, 18, 24, 26, 30, 34, 32], [6, 9, 14, 18, 19, 22, 25, 23]],
+  },
+  categories: {
+    title: "Top Categories",
+    groups: [
+      { id: "ui", name: "UI Kits", color: "#6366f1" },
+      { id: "anim", name: "Motion", color: "#22d3ee" },
+    ],
+    periods: [
+      { label: "30d", total: 1420, delta: "+14%", compare: "vs prior" },
+      { label: "90d", total: 4180, delta: "+22%", compare: "vs prior" },
+    ],
+    items: [
+      { name: "Cards", group: "ui", values: [540, 1620] },
+      { name: "Heroes", group: "anim", values: [480, 1410] },
+      { name: "Buttons", group: "ui", values: [400, 1150] },
+    ],
+  },
+  seasonality: {
+    title: "Engagement",
+    axis: ["Q1", "Q2", "Q3", "Q4", "Peak", "Retention"],
+    years: [
+      {
+        label: "2026",
+        values: [78, 84, 88, 94, 96, 89],
+        stats: [{ label: "Peak", value: 96, delta: "+8%", note: "All-time high" }],
+        rows: [{ label: "Avg Score", value: "88.2" }],
+      },
+    ],
+  },
+};
+
+export default function AnalyticsBentoPreview(props: Partial<AnalyticsBentoProps>) {
+  return <AnalyticsBento {...DEMO_ANALYTICS} {...props} />;
+}

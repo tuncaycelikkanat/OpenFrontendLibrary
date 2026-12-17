@@ -189,4 +189,38 @@ export function Tree({ items, selected, onSelect, expanded, defaultExpanded = []
 
 export { Tree as Component };
 
-export default Tree;
+const DEMO_TREE: TreeNode[] = [
+  {
+    id: "src",
+    label: "src",
+    meta: "3 items",
+    children: [
+      { id: "app", label: "App.tsx", meta: "4.2 KB" },
+      { id: "index", label: "index.css", meta: "1.1 KB" },
+      {
+        id: "components",
+        label: "components",
+        children: [
+          { id: "button", label: "Button.tsx", meta: "2.4 KB" },
+          { id: "card", label: "Card.tsx", meta: "1.8 KB" },
+        ],
+      },
+    ],
+  },
+  { id: "pkg", label: "package.json", meta: "980 B" },
+];
+
+export default function TreeViewFileBrowserPreview(props: Partial<TreeProps>) {
+  const [selected, setSelected] = React.useState(props.selected ?? "app");
+  return (
+    <div className="w-full max-w-sm rounded-xl border border-border p-3 bg-card">
+      <Tree
+        items={props.items ?? DEMO_TREE}
+        defaultExpanded={props.defaultExpanded ?? ["src", "components"]}
+        selected={selected}
+        onSelect={(id) => setSelected(id)}
+        label={props.label ?? "Project files"}
+      />
+    </div>
+  );
+}

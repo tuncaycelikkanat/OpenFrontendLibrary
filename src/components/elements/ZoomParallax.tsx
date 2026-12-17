@@ -55,4 +55,14 @@ export function ZoomParallax({ images }: ZoomParallaxProps) {
 	);
 }
 
-export default ZoomParallax;
+const DEMO_IMAGES: Image[] = [
+  { src: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop", alt: "Landscape 1" },
+  { src: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&auto=format&fit=crop", alt: "Landscape 2" },
+  { src: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop", alt: "Landscape 3" },
+  { src: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&auto=format&fit=crop", alt: "Landscape 4" },
+  { src: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&auto=format&fit=crop", alt: "Landscape 5" },
+];
+
+export default function ZoomParallaxPreview(props: Partial<ZoomParallaxProps>) {
+  return <ZoomParallax images={props.images ?? DEMO_IMAGES} />;
+}

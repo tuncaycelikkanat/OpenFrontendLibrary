@@ -1077,6 +1077,37 @@ function TaskIcon({ icon }: { icon?: IconKey | React.ReactNode }) {
   return <Icon aria-hidden className={cn("h-3 w-3 shrink-0", tint)} strokeWidth={2.25} />;
 }
 
-export default KanbanBoard;
+const DEMO_COLUMNS: KanbanColumn[] = [
+  {
+    id: "todo",
+    title: "To Do",
+    accent: "slate",
+    tasks: [
+      { id: "t1", title: "Design system tokens", note: "Finalize spacing & radii", priority: "high", category: "Design", icon: "brand", due: "Tomorrow", assignees: [{ name: "Alex" }] },
+      { id: "t2", title: "API rate limiter", note: "Add sliding window", priority: "normal", category: "Infra", icon: "infra", due: "Fri", assignees: [{ name: "Sam" }] },
+    ],
+  },
+  {
+    id: "doing",
+    title: "In Progress",
+    accent: "blue",
+    tasks: [
+      { id: "t3", title: "Interactive kanban drag", note: "Smooth spring physics", priority: "urgent", category: "Web app", icon: "web", due: "Today", assignees: [{ name: "Maya" }] },
+    ],
+  },
+  {
+    id: "done",
+    title: "Done",
+    accent: "emerald",
+    tasks: [
+      { id: "t4", title: "Dark mode support", priority: "low", category: "Docs", icon: "docs", assignees: [{ name: "Liam" }] },
+    ],
+  },
+];
+
+export default function KanbanBoardPreview(props: Partial<KanbanBoardProps>) {
+  const [cols, setCols] = React.useState(props.columns ?? DEMO_COLUMNS);
+  return <KanbanBoard {...props} columns={cols} onChange={setCols} />;
+}
 
 export { KanbanBoard as Component };

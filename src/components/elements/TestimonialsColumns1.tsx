@@ -53,4 +53,16 @@ export const TestimonialsColumn = (props: {
 
 ;
 
-export default TestimonialsColumn;
+const DEMO_TESTIMONIALS = [
+  { text: "This UI library cut our frontend build time in half.", image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&fit=crop", name: "Elena Vance", role: "Product Designer" },
+  { text: "Clean code, zero lock-in, and smooth animations out of the box.", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&fit=crop", name: "Marcus Chen", role: "Frontend Lead" },
+  { text: "Our design team loves the attention to detail in every interaction.", image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&fit=crop", name: "Sofia Patel", role: "Design Engineer" },
+];
+
+export default function TestimonialsColumns1Preview() {
+  return (
+    <div className="h-[420px] overflow-hidden flex justify-center">
+      <TestimonialsColumn testimonials={DEMO_TESTIMONIALS} duration={14} />
+    </div>
+  );
+}
