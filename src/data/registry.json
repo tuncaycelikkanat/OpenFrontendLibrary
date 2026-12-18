@@ -1110,5 +1110,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "BeuiClickBurst",
+    "title": "BeuiClickBurst",
+    "description": "BeuiClickBurst UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
