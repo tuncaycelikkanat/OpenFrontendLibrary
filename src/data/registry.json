@@ -1119,5 +1119,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "MeteorGridBackground",
+    "title": "Meteor Grid Background",
+    "description": "Meteor Grid Background UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
