@@ -1137,5 +1137,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "3dChromeText",
+    "title": "3d Chrome Text",
+    "description": "3d Chrome Text UI component.",
+    "categories": [
+      "text"
+    ],
+    "scroll": false
   }
 ]
