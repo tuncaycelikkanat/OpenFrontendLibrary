@@ -1128,5 +1128,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "StringField",
+    "title": "String Field",
+    "description": "String Field UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
