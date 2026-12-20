@@ -1146,5 +1146,14 @@
       "text"
     ],
     "scroll": false
+  },
+  {
+    "id": "SmokeWindFooter",
+    "title": "Smoke Wind Footer",
+    "description": "Smoke Wind Footer UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
