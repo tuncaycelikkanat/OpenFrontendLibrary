@@ -1155,5 +1155,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "AgentMonitorLite",
+    "title": "Agent Monitor Lite",
+    "description": "Agent Monitor Lite UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
