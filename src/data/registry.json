@@ -1164,5 +1164,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "NeonScriptPartners",
+    "title": "Neon Script Partners",
+    "description": "Neon Script Partners UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": true
   }
 ]
