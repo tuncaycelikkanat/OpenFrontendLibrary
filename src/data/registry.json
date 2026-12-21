@@ -1173,5 +1173,14 @@
       "animations"
     ],
     "scroll": true
+  },
+  {
+    "id": "RemindersTaskCard",
+    "title": "Reminders Task Card",
+    "description": "Reminders Task Card UI component.",
+    "categories": [
+      "cards"
+    ],
+    "scroll": false
   }
 ]
