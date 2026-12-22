@@ -1182,5 +1182,14 @@
       "cards"
     ],
     "scroll": false
+  },
+  {
+    "id": "SlhtteLiquidRippleHero",
+    "title": "Slhtte Liquid Ripple Hero",
+    "description": "Slhtte Liquid Ripple Hero UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
