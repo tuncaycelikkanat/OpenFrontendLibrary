@@ -1191,5 +1191,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "PrismIris",
+    "title": "PrismIris",
+    "description": "PrismIris UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
