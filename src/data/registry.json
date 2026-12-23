@@ -1200,5 +1200,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "DonutChartWithTotal",
+    "title": "Donut Chart With Total",
+    "description": "Donut Chart With Total UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
