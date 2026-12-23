@@ -1209,5 +1209,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "AgentFlow",
+    "title": "Agent Flow",
+    "description": "Agent Flow UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
