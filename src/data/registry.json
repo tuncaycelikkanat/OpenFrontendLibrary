@@ -1218,5 +1218,23 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "YarnUnwindScroll",
+    "title": "Yarn Unwind Scroll",
+    "description": "Yarn Unwind Scroll UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": true
+  },
+  {
+    "id": "WaxSealButton",
+    "title": "Wax Seal Button",
+    "description": "Wax Seal Button UI component.",
+    "categories": [
+      "buttons"
+    ],
+    "scroll": false
   }
 ]
