@@ -1245,5 +1245,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "BalloonDialog",
+    "title": "Balloon Dialog",
+    "description": "Balloon Dialog UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
