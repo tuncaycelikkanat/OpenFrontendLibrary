@@ -1236,5 +1236,14 @@
       "buttons"
     ],
     "scroll": false
+  },
+  {
+    "id": "FeatureGrid",
+    "title": "Feature Grid",
+    "description": "Feature Grid UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
