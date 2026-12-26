@@ -1263,5 +1263,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "SilkRibbonHeroDemo",
+    "title": "Silk Ribbon Hero Demo",
+    "description": "Silk Ribbon Hero Demo UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
