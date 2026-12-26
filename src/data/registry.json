@@ -1254,5 +1254,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "HelixGallery",
+    "title": "Helix Gallery",
+    "description": "Helix Gallery UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
