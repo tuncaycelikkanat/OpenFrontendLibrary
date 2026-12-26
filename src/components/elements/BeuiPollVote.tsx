@@ -905,4 +905,16 @@ export function PollVote({
   );
 }
 
-export default PollVote
+const DEMO_POLL_OPTIONS: PollOption[] = [
+  { id: "motion", label: "Motion / Framer", votes: 48 },
+  { id: "gsap", label: "GSAP Timeline", votes: 31 },
+  { id: "css", label: "Pure CSS Transitions", votes: 21 },
+];
+
+export default function BeuiPollVotePreview(props: Partial<PollVoteProps>) {
+  return (
+    <div className="w-full max-w-md">
+      <PollVote options={props.options ?? DEMO_POLL_OPTIONS} {...props} />
+    </div>
+  );
+}

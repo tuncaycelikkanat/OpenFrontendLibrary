@@ -17,7 +17,7 @@
 
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react'
 import type { ComponentProps, CSSProperties, KeyboardEvent as ReactKeyboardEvent } from 'react'
-import { cn } from 'cn'
+import { cn } from '@/lib/utils'
 
 /** One card on the helix, and what its open panel shows. */
 export interface HelixGalleryItem {

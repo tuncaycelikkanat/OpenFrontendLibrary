@@ -1157,15 +1157,6 @@
     "scroll": false
   },
   {
-    "id": "AgentMonitorLite",
-    "title": "Agent Monitor Lite",
-    "description": "Agent Monitor Lite UI component.",
-    "categories": [
-      "animations"
-    ],
-    "scroll": false
-  },
-  {
     "id": "NeonScriptPartners",
     "title": "Neon Script Partners",
     "description": "Neon Script Partners UI component.",

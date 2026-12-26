@@ -330,4 +330,13 @@ const css = `
 @media (prefers-reduced-motion:reduce){.fxg *{transition:none!important;animation:none!important}}
 `;
 
-export default FeatureGrid;
+const DEMO_FEATURES: [FeatureGridItem, FeatureGridItem, FeatureGridItem, FeatureGridItem] = [
+  { title: "Adaptive Layout", description: "Fluid grid primitives built for any viewport.", art: "bars" },
+  { title: "Zero Lock-In", description: "Copy standalone React + Tailwind code directly.", art: "ring" },
+  { title: "Spring Motion", description: "Hardware-accelerated physics out of the box.", art: "wave" },
+  { title: "Composable Stack", description: "Clean TypeScript APIs with dark mode support.", art: "stack" },
+];
+
+export default function FeatureGridPreview(props: Partial<FeatureGridProps>) {
+  return <FeatureGrid items={props.items ?? DEMO_FEATURES} {...props} />;
+}
