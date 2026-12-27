@@ -1272,5 +1272,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "ClothGallery",
+    "title": "Cloth Gallery",
+    "description": "Cloth Gallery UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
