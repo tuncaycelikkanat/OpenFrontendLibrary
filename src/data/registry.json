@@ -1263,5 +1263,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "WaxSealLetter",
+    "title": "Wax Seal Letter",
+    "description": "Wax Seal Letter UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
