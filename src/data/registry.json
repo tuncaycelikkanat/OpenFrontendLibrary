@@ -1281,5 +1281,14 @@
       "animations"
     ],
     "scroll": false
+  },
+  {
+    "id": "SunlitWater",
+    "title": "Sunlit Water",
+    "description": "Sunlit Water UI component.",
+    "categories": [
+      "animations"
+    ],
+    "scroll": false
   }
 ]
